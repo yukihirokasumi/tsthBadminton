@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>ランダムカラー</title>
+<style>
+  body { margin:0; height:100vh; }
+</style>
+</head>
+<body>
+<script>
+const colors = ["#FF0000", "#00FF00", "#0000FF", "#FFFF00", "#FF00FF", "#00FFFF"];
+function changeColor() {
+  document.body.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+}
+setInterval(changeColor, 1000); // 1秒ごとに切り替え
+changeColor();
+</script>
+</body>
+</html>
